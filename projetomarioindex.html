@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./projetomariostyle.css">
+    <title> Projeto Mario </title>
+</head>
+
+<body>
+
+    <div class="cabeçalho">
+        <img src="./Projeto Mario/logo-header.png" alt="logo" class="imglogo">
+        <a class="link">Home</a>
+        <a class="linkfaleconosco" onclick="mostrarformulario()">Fale conosco</a>
+        <a class="link">Nossos Serviços</a>
+
+    </div>
+
+    
+    <div class=" caixa-maior">
+    <div class="div-1">
+        <img src="./Projeto Mario/logo.png">
+        <p class="headline1"> 🔧 Encanadores Mario & Luigi - Resolvendo Seus Problemas Hidráulicos Com Estilo! 🔧</p>
+
+        <p>
+        Você já se encontrou em uma situação de emergência com encanamento? Vazamentos inesperados, canos
+        entupidos ou torneiras que não param de pingar? Não se preocupe, porque estamos aqui para salvar o dia!
+        Apresentamos a vocês os encanadores mais famosos do Reino dos Cogumelos - Mario e Luigi! 
+    
+        </p>
+
+        <button onclick="mostrarformulario()"> Entre em contato </button>
+    </div>
+
+    <div class="div-2">
+        
+    
+        <img src="./Projeto Mario/mario.png" alt=" mario" class="img2">
+
+    </div>
+
+</div>
+
+
+    <div class="caixa-video">
+
+        <video src="./Projeto Mario/video.mp4" autoplay loop muted></video>
+        <div class="pelicula"></div>
+    </div>
+
+    <div class="caixa-whatsapp">
+
+        <a href="https://wa.me/5514996258801?text=Preciso%20de%20um%20servi%C3%A7o." class="link-whatsapp">
+
+        <img src="./Projeto Mario/whatsapp.png" alt="botao-whatsapp">
+
+         </a>   
+    </div>
+
+    <form class="formulario">
+
+            <input type="text" name="nome" placeholder="Seu nome">
+            <input type´="number" name="telefone" placeholder="Telefone">
+            <input type="email" name="email" placeholder="Seu e-mail">
+            <textarea placeholder="Digite o seu problema aqui..." name="problema" ></textarea>
+            <button>Enviar</button>
+
+
+    </form>
+
+    <div class="mascara-formulario" onclick="esconderformulario()">
+
+    </div>
+
+
+</body>
+
+<script SRC="./scripts.js"></script>
+
+</html>
